@@ -10,16 +10,13 @@ Currently exploring **Software Development, Artificial Intelligence and Backend 
 
 ---
 
-### A little about my journey
+### A little about me
 
 - 🎓 CSE – Artificial Intelligence & Machine Learning
 - 💻 Working with Python, Java and web technologies
 - 🚀 Building projects that turn ideas into practical solutions
 - 🌱 Learning something new with every project
-
-\<p align="center">   \<i>Thanks for visiting my profile! Feel free to explore my repositories.\</i> \</p>
-
-
+  
 ---
 
 ## 🛠️ Technologies I Work With
@@ -57,8 +54,6 @@ An AI-powered weather information project developed for Smart India Hackathon 20
 
 ---
 
----
-
 ## 🏆 Certifications & Learning
 
 - **Java Programming** — Oracle
@@ -67,3 +62,4 @@ An AI-powered weather information project developed for Smart India Hackathon 20
 - **C++ Programming Training** — IIT Bombay
 
 ---
+\<p align="center">   \<i>Thanks for visiting my profile! Feel free to explore my repositories.\</i> \</p>
