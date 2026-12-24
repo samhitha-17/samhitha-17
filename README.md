@@ -56,3 +56,14 @@ An AI-powered weather information project developed for Smart India Hackathon 20
 `Python` `NLP` `Weather APIs` `HTML` `CSS` `JavaScript`
 
 ---
+
+---
+
+## 🏆 Certifications & Learning
+
+- **Java Programming** — Oracle
+- **Python 101 for Data Science** — IBM
+- **C Programming Training** — IIT Bombay
+- **C++ Programming Training** — IIT Bombay
+
+---
