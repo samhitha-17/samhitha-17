@@ -19,3 +19,40 @@ Currently exploring **Software Development, Artificial Intelligence and Backend 
 
 \<p align="center">   \<i>Thanks for visiting my profile! Feel free to explore my repositories.\</i> \</p>
 
+
+---
+
+## 🛠️ Technologies I Work With
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, Java, C, C++ |
+| Web | HTML, CSS, JavaScript |
+| Backend | FastAPI, Spring Boot |
+| Database | SQLite, MySQL |
+| Tools | Git, GitHub, VS Code, IntelliJ IDEA |
+
+---
+
+## 🚀 Featured Projects
+
+### RegAudit Platform
+**Loan Compliance Automation**
+
+A document verification platform that uses OCR and rule-based validation to identify missing or inconsistent information in loan documents.
+
+`Python` `FastAPI` `SQLite` `Tesseract OCR`
+
+### Smart Expense Tracker
+
+A Java desktop application for managing expenses, visualizing spending patterns and exporting financial records.
+
+`Java` `Swing` `SQLite`
+
+### WeatherGPT | Team Skynexus
+
+An AI-powered weather information project developed for Smart India Hackathon 2026, integrating weather APIs and multilingual interaction.
+
+`Python` `NLP` `Weather APIs` `HTML` `CSS` `JavaScript`
+
+---
