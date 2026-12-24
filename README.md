@@ -60,6 +60,8 @@ An AI-powered weather information project developed for Smart India Hackathon 20
 - **Python 101 for Data Science** — IBM
 - **C Programming Training** — IIT Bombay
 - **C++ Programming Training** — IIT Bombay
+- **Java Programming Training - IIT Bombay
+- **Python Programming Training - IIT Bombay
 
 ---
 \<p align="center">   \<i>Thanks for visiting my profile! Feel free to explore my repositories.\</i> \</p>
