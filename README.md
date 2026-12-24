@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Samhitha.
 
-<!--
-**samhitha-17/samhitha-17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Developer
 
-Here are some ideas to get you started:
+I'm an undergraduate student specializing in Artificial Intelligence and Machine Learning, interested in exploring how technology can solve everyday problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy experimenting with new technologies, building practical applications, and learning through hands-on projects.
+
+Currently exploring **Software Development, Artificial Intelligence and Backend Technologies.**
+
+---
+
+### A little about my journey
+
+- 🎓 CSE – Artificial Intelligence & Machine Learning
+- 💻 Working with Python, Java and web technologies
+- 🚀 Building projects that turn ideas into practical solutions
+- 🌱 Learning something new with every project
+
+\<p align="center">   \<i>Thanks for visiting my profile! Feel free to explore my repositories.\</i> \</p>
+
